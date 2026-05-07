@@ -1,0 +1,10 @@
+create_table("posicions") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("embarcacion_id", "uuid", {})
+	t.Column("latitud", "decimal", {})
+	t.Column("longitud", "decimal", {})
+	t.Column("velocidad", "decimal", {})
+	t.Column("rumbo", "integer", {})
+	t.Column("timestamp", "timestamp", {})
+	t.Timestamps()
+}

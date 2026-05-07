@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: mares_system_app
+
+    environment:
+      GO_ENV: development
+      ADDR: 0.0.0.0
+      DATABASE_URL: postgresql://postgres.lqvojgealkylxinrxozg:OUh3nEm6VUmcnj1Q@aws-1-us-east-2.pooler.supabase.com:6543/postgres?pgbouncer=true&sslmode=require
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - .:/app

@@ -1,0 +1,6 @@
+- id: "embarcacion.created.success"
+  translation: "Embarcacion was successfully created."
+- id: "embarcacion.updated.success"
+  translation: "Embarcacion was successfully updated."
+- id: "embarcacion.destroyed.success"
+  translation: "Embarcacion was successfully destroyed."

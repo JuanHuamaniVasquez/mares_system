@@ -1,0 +1,33 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Alertas</h3>
+  <div class="float-end">
+    <%= linkTo(newAlertasPath(), {class: "btn btn-primary"}) { %>
+      Create New Alerta
+    <% } %>
+  </div>
+</div>
+
+<table class="table table-hover table-bordered">
+  <thead class="thead-light">
+    <th>EmbarcacionID</th><th>Tipo</th><th>Fecha</th><th>Estado</th>
+    <th>&nbsp;</th>
+  </thead>
+  <tbody>
+    <%= for (alerta) in alertas { %>
+      <tr>
+        <td class="align-middle"><%= alerta.EmbarcacionID %></td><td class="align-middle"><%= alerta.Tipo %></td><td class="align-middle"><%= alerta.Fecha %></td><td class="align-middle"><%= alerta.Estado %></td>
+        <td>
+          <div class="float-end">
+            <%= linkTo(alertaPath({ alerta_id: alerta.ID }), {class: "btn btn-info", body: "View"}) %>
+            <%= linkTo(editAlertaPath({ alerta_id: alerta.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+            <%= linkTo(alertaPath({ alerta_id: alerta.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+          </div>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>
+
+<div class="text-center">
+  <%= paginator(pagination) %>
+</div>

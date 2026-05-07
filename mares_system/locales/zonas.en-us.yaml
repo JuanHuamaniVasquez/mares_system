@@ -1,0 +1,6 @@
+- id: "zona.created.success"
+  translation: "Zona was successfully created."
+- id: "zona.updated.success"
+  translation: "Zona was successfully updated."
+- id: "zona.destroyed.success"
+  translation: "Zona was successfully destroyed."

@@ -1,0 +1,6 @@
+- id: "alerta.created.success"
+  translation: "Alerta was successfully created."
+- id: "alerta.updated.success"
+  translation: "Alerta was successfully updated."
+- id: "alerta.destroyed.success"
+  translation: "Alerta was successfully destroyed."

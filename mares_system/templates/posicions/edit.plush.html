@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Edit Posicion</h3>
+</div>
+
+<%= formFor(posicion, {action: posicionPath({ posicion_id: posicion.ID }), method: "PUT"}) { %>
+  <%= partial("posicions/form.html") %>
+  <%= linkTo(posicionPath({ posicion_id: posicion.ID }), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

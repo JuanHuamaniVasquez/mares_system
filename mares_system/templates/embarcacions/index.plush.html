@@ -1,0 +1,44 @@
+<div class="page-header">
+  <h1>Embarcaciones Registradas</h1>
+</div>
+
+<a href="/embarcacions/new" class="btn btn-primary">Nueva Embarcación</a>
+
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Tipo</th>
+      <th>Bandera</th>
+      <th>Estado</th>
+      <th>Fecha Creación</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <%= for (embarcacion) in embarcacions { %>
+      <tr>
+        <td><strong><%= embarcacion.Nombre %></strong></td>
+        <td><%= embarcacion.Tipo %></td>
+        <td><%= embarcacion.Bandera %></td>
+
+        <td>
+          <%= if (embarcacion.Estado == "Activo") { %>
+            <span><%= embarcacion.Estado %></span>
+          <% } else if (embarcacion.Estado == "Inactivo") { %>
+            <span><%= embarcacion.Estado %></span>
+          <% } else { %>
+            <span><%= embarcacion.Estado %></span>
+          <% } %>
+        </td>
+
+        <td><%= embarcacion.CreatedAt.Format("02/01/2006") %></td>
+
+        <td>
+          <a href="/embarcacions/<%= embarcacion.ID %>">Ver</a>
+          <a href="/embarcacions/<%= embarcacion.ID %>/edit">Editar</a>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>

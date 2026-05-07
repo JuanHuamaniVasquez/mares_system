@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Edit Alerta</h3>
+</div>
+
+<%= formFor(alerta, {action: alertaPath({ alerta_id: alerta.ID }), method: "PUT"}) { %>
+  <%= partial("alertas/form.html") %>
+  <%= linkTo(alertaPath({ alerta_id: alerta.ID }), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

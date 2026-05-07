@@ -1,0 +1,8 @@
+create_table("embarcacions") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("nombre", "string", {})
+	t.Column("tipo", "string", {})
+	t.Column("bandera", "string", {})
+	t.Column("estado", "string", {})
+	t.Timestamps()
+}

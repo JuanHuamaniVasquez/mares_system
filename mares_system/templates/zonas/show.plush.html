@@ -1,0 +1,38 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Zona Details</h3>
+
+  <div class="float-end">
+    <%= linkTo(zonasPath(), {class: "btn btn-info"}) { %>
+      Back to all Zonas
+    <% } %>
+    <%= linkTo(editZonaPath({ zona_id: zona.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+    <%= linkTo(zonaPath({ zona_id: zona.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+  </div>
+</div>
+
+
+
+<ul class="list-group mb-2 ">
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Nombre</label>
+    <p class="d-inline-block"><%= zona.Nombre %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Tipo</label>
+    <p class="d-inline-block"><%= zona.Tipo %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Descripcion</label>
+    <p class="d-inline-block"><%= zona.Descripcion %></p>
+  </li>
+
+
+</ul>

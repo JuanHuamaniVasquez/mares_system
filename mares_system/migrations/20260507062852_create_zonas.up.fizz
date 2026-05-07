@@ -1,0 +1,7 @@
+create_table("zonas") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("nombre", "string", {})
+	t.Column("tipo", "string", {})
+	t.Column("descripcion", "text", {})
+	t.Timestamps()
+}

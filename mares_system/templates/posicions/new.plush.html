@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">New Posicion</h3>
+</div>
+
+<%= formFor(posicion, {action: posicionsPath(), method: "POST"}) { %>
+  <%= partial("posicions/form.html") %>
+  <%= linkTo(posicionsPath(), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

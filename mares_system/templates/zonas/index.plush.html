@@ -1,0 +1,33 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Zonas</h3>
+  <div class="float-end">
+    <%= linkTo(newZonasPath(), {class: "btn btn-primary"}) { %>
+      Create New Zona
+    <% } %>
+  </div>
+</div>
+
+<table class="table table-hover table-bordered">
+  <thead class="thead-light">
+    <th>Nombre</th><th>Tipo</th>
+    <th>&nbsp;</th>
+  </thead>
+  <tbody>
+    <%= for (zona) in zonas { %>
+      <tr>
+        <td class="align-middle"><%= zona.Nombre %></td><td class="align-middle"><%= zona.Tipo %></td>
+        <td>
+          <div class="float-end">
+            <%= linkTo(zonaPath({ zona_id: zona.ID }), {class: "btn btn-info", body: "View"}) %>
+            <%= linkTo(editZonaPath({ zona_id: zona.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+            <%= linkTo(zonaPath({ zona_id: zona.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+          </div>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>
+
+<div class="text-center">
+  <%= paginator(pagination) %>
+</div>

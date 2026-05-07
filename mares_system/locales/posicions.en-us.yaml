@@ -1,0 +1,6 @@
+- id: "posicion.created.success"
+  translation: "Posicion was successfully created."
+- id: "posicion.updated.success"
+  translation: "Posicion was successfully updated."
+- id: "posicion.destroyed.success"
+  translation: "Posicion was successfully destroyed."

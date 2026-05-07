@@ -1,0 +1,6 @@
+- id: "incidente_sar.created.success"
+  translation: "IncidenteSar was successfully created."
+- id: "incidente_sar.updated.success"
+  translation: "IncidenteSar was successfully updated."
+- id: "incidente_sar.destroyed.success"
+  translation: "IncidenteSar was successfully destroyed."

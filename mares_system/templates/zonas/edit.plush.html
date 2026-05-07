@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Edit Zona</h3>
+</div>
+
+<%= formFor(zona, {action: zonaPath({ zona_id: zona.ID }), method: "PUT"}) { %>
+  <%= partial("zonas/form.html") %>
+  <%= linkTo(zonaPath({ zona_id: zona.ID }), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

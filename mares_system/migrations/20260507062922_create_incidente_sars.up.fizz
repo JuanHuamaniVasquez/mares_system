@@ -1,0 +1,12 @@
+create_table("incidente_sars") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("embarcacion_id", "uuid", {null: true})
+	t.Column("tipo_incidente", "string", {})
+	t.Column("descripcion", "text", {})
+	t.Column("fecha_inicio", "timestamp", {})
+	t.Column("fecha_fin", "timestamp", {null: true})
+	t.Column("estado", "string", {})
+	t.Column("latitud", "decimal", {})
+	t.Column("longitud", "decimal", {})
+	t.Timestamps()
+}

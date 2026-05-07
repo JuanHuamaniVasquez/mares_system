@@ -1,0 +1,33 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Posicions</h3>
+  <div class="float-end">
+    <%= linkTo(newPosicionsPath(), {class: "btn btn-primary"}) { %>
+      Create New Posicion
+    <% } %>
+  </div>
+</div>
+
+<table class="table table-hover table-bordered">
+  <thead class="thead-light">
+    <th>EmbarcacionID</th><th>Latitud</th><th>Longitud</th><th>Velocidad</th><th>Rumbo</th><th>Timestamp</th>
+    <th>&nbsp;</th>
+  </thead>
+  <tbody>
+    <%= for (posicion) in posicions { %>
+      <tr>
+        <td class="align-middle"><%= posicion.EmbarcacionID %></td><td class="align-middle"><%= posicion.Latitud %></td><td class="align-middle"><%= posicion.Longitud %></td><td class="align-middle"><%= posicion.Velocidad %></td><td class="align-middle"><%= posicion.Rumbo %></td><td class="align-middle"><%= posicion.Timestamp %></td>
+        <td>
+          <div class="float-end">
+            <%= linkTo(posicionPath({ posicion_id: posicion.ID }), {class: "btn btn-info", body: "View"}) %>
+            <%= linkTo(editPosicionPath({ posicion_id: posicion.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+            <%= linkTo(posicionPath({ posicion_id: posicion.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+          </div>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>
+
+<div class="text-center">
+  <%= paginator(pagination) %>
+</div>

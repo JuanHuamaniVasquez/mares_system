@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Edit IncidenteSar</h3>
+</div>
+
+<%= formFor(incidenteSar, {action: incidenteSarPath({ incidente_sar_id: incidenteSar.ID }), method: "PUT"}) { %>
+  <%= partial("incidente_sars/form.html") %>
+  <%= linkTo(incidenteSarPath({ incidente_sar_id: incidenteSar.ID }), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

@@ -1,0 +1,52 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Alerta Details</h3>
+
+  <div class="float-end">
+    <%= linkTo(alertasPath(), {class: "btn btn-info"}) { %>
+      Back to all Alertas
+    <% } %>
+    <%= linkTo(editAlertaPath({ alerta_id: alerta.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+    <%= linkTo(alertaPath({ alerta_id: alerta.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+  </div>
+</div>
+
+
+
+<ul class="list-group mb-2 ">
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">EmbarcacionID</label>
+    <p class="d-inline-block"><%= alerta.EmbarcacionID %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Tipo</label>
+    <p class="d-inline-block"><%= alerta.Tipo %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Descripcion</label>
+    <p class="d-inline-block"><%= alerta.Descripcion %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Fecha</label>
+    <p class="d-inline-block"><%= alerta.Fecha %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Estado</label>
+    <p class="d-inline-block"><%= alerta.Estado %></p>
+  </li>
+
+
+</ul>
