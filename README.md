@@ -1,4 +1,4 @@
-# Exposición - Hugo Framework: Sistema de Gestión de Embarcaciones
+# Exposición - Buffalo Framework de Go: Sistema de Gestión de Embarcaciones
 
 **Universidad La Salle**  
 Facultad de Ingenierías y Arquitectura  
